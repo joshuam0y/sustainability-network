@@ -49,9 +49,6 @@ flag, and the email address "Report a problem" links send to. Edit it on GitHub 
 People are added to the theme from their papers at the next morning update. The sites say "20 themes" in a few
 places (`site/src/App.jsx`, `README.md`), so change those too. To rename or remove a theme, change the same three files.
 
-**Getting help.** Northeastern students get Claude for free. With [Claude Code](https://claude.com/claude-code), open
-this repository and describe the change in plain English (for example "add a theme called Water"). It can read these
-files and make the edits.
 
 ## Who has access
 
