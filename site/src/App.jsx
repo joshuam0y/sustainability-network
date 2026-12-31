@@ -138,7 +138,6 @@ export default function App() {
             </p>
             <p>Something missing or wrong? <a href={network.meta.contact} target="_blank" rel="noreferrer">Tell the sustainability team</a>.</p>
           </details>
-          <p className="rail-note">Map built by <a href="https://joshuamoy.com/" target="_blank" rel="noopener">Joshua Moy</a></p>
           </>
         )}
       </header>
