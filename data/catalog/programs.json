@@ -42535,7 +42535,7 @@
   "type": "Certificate",
   "level": "Graduate",
   "college": "College of Professional Studies",
-  "url": "https://catalog.northeastern.edu/graduate/professional-studies/graduate-certificate-programs/geographic-information-systems-graduate-certificate/",
+  "url": "https://catalog.northeastern.edu/graduate/professional-studies/graduate-certificate-programs/geographic-information-systems-graduate-certificate-vtl/",
   "description": "The Graduate Certificate in Geographic Information Systems program offers hands-on training to give students the necessary skills and understanding to apply GIS competently and effectively. The curriculum offers instruction in GIS theory, practical hands-on exposure to GIS software and hardware, study of the representation of data in mapped and tabular forms, and experience in planning and constructing spatial databases. Standard fields using GIS include healthcare, public safety, environmental management, transportation and operations technology, real estate, and public utilities.",
   "notice": "",
   "courses": [
@@ -42576,7 +42576,7 @@
   "type": "Certificate",
   "level": "Graduate",
   "college": "College of Professional Studies",
-  "url": "https://catalog.northeastern.edu/graduate/professional-studies/graduate-certificate-programs/geographic-information-systems-graduate-certificate-vtl/",
+  "url": "https://catalog.northeastern.edu/graduate/professional-studies/graduate-certificate-programs/geographic-information-systems-graduate-certificate/",
   "description": "The Graduate Certificate in Geographic Information Systems program offers hands-on training to give students the necessary skills and understanding to apply GIS competently and effectively. The curriculum offers instruction in GIS theory, practical hands-on exposure to GIS software and hardware, study of the representation of data in mapped and tabular forms, and experience in planning and constructing spatial databases. Standard fields using GIS include healthcare, public safety, environmental management, transportation and operations technology, real estate, and public utilities.",
   "notice": "",
   "courses": [
@@ -50626,7 +50626,7 @@
   "type": "Certificate",
   "level": "Graduate",
   "college": "School of Law",
-  "url": "https://catalog.northeastern.edu/graduate/law/graduate-certificates/intellectual-property-law-graduate-certificate/",
+  "url": "https://catalog.northeastern.edu/graduate/law/graduate-certificates/intellectual-property-law-graduate-certificate-vtl/",
   "description": "The Graduate Certificate in Intellectual Property Law is designed to provide professionals who work in intellectual property, technology transfer, licensing, or related areas, as well as inventors and entrepreneurs, with the skills they need to recognize and protect intellectual property rights.",
   "notice": "",
   "courses": [
@@ -50657,7 +50657,7 @@
   "type": "Certificate",
   "level": "Graduate",
   "college": "School of Law",
-  "url": "https://catalog.northeastern.edu/graduate/law/graduate-certificates/intellectual-property-law-graduate-certificate-vtl/",
+  "url": "https://catalog.northeastern.edu/graduate/law/graduate-certificates/intellectual-property-law-graduate-certificate/",
   "description": "The Graduate Certificate in Intellectual Property Law is designed to provide professionals who work in intellectual property, technology transfer, licensing, or related areas, as well as inventors and entrepreneurs, with the skills they need to recognize and protect intellectual property rights.",
   "notice": "",
   "courses": [
@@ -196339,7 +196339,7 @@
   ]
  },
  {
-  "name": "Media and Screen Studies and English, BA (Boston",
+  "name": "Media and Screen Studies and English, BA (Boston)",
   "type": "Bachelor's",
   "level": "Undergraduate",
   "college": "College of Arts, Media and Design",
@@ -229630,6 +229630,177 @@
    },
    {
     "code": "SBSY 5200",
+    "role": "option",
+    "section": ""
+   }
+  ]
+ },
+ {
+  "name": "Sustainable Processes and Materials, Minor",
+  "type": "Minor",
+  "level": "Undergraduate",
+  "college": "College of Engineering",
+  "url": "https://catalog.northeastern.edu/undergraduate/engineering/chemical/sustainable-processes-materials-minor/",
+  "description": "The sustainable processes and materials minor opens opportunities for students across the university who are interested in gaining knowledge in sustainability from a process engineering perspective. Students have an opportunity to develop a deeper understanding of process engineering as emphasized in chemical engineering principles, learn sustainability concepts as presented in process engineering, and form context for these concepts with environmental principles and other sustainable examples.",
+  "notice": "",
+  "courses": [
+   {
+    "code": "CHME 2308",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5101",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5102",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHEM 2326",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CIVE 2334",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5621",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5642",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5692",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CHME 5510",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CIVE 4566",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "CIVE 5527",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ECON 3423",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 1400",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 1401",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 1500",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 1501",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 2515",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 3150",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "ENVR 5350",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "GE 3300",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "LARC 2130",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "LARC 2140",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "LARC 2230",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "LARC 2330",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "LARC 2340",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "POLS 2395",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "PPUA 5249",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "PPUA 5260",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "PPUA 5268",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "SBSY 5100",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "SBSY 5200",
+    "role": "option",
+    "section": ""
+   },
+   {
+    "code": "SOCL 2485",
     "role": "option",
     "section": ""
    }
